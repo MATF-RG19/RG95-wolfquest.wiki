@@ -1,1 +1,1 @@
-Welcome to the RG95-wolfquest wiki!
+# Wolf Quest wiki
