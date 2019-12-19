@@ -1,13 +1,12 @@
-# Prvi izvestaj
-
-## Uradjeno:
+## Prvi izvestaj
+### Uradjeno:
 * Inicijalizacija
 * Postavljena kamera
-* Postavljeno osvetljenje
 * Postavljena pocetna pozicija vuka(lopta)
-## Plan za sledecu nedelju:
+### Plan za sledecu nedelju:
 * Izgeld vuka
 * Deo terena(brdo, jelka)
 * Potencijalno prepreke
-## Izgeld projekta:
-![]([url=https://imgbb.com/][img]https://i.ibb.co/MC8j4cB/01.png[/img][/url])
+### Izgeld projekta:
+![01](https://user-images.githubusercontent.com/43257971/71218038-526a8800-22c0-11ea-87ea-6135c27b8714.png)![02](https://user-images.githubusercontent.com/43257971/71218092-8f367f00-22c0-11ea-841f-0dd8a31be0ba.png)
+
